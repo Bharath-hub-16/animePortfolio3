@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0e0e10">
+  <meta name="description" content="B Bharath, Computer Science and Engineering graduate. Explore my MERN stack applications, Python chatbot, JavaScript game, education and training.">
+  <title>B Bharath — Full Stack Developer</title>
+  <link rel="icon" type="image/svg+xml" href="./b.svg">
+  <link rel="preload" href="./bharath.webp" as="image">
+  <link rel="stylesheet" href="./src/style.css">
+  <script>
+    if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      document.documentElement.classList.add('preparing')
+      window.pageFallback = setTimeout(() => document.documentElement.classList.remove('preparing'), 5000)
+    }
+  </script>
+  <script type="module" src="./src/main.js"></script>
+</head>
+<body>
+  <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"/></symbol>
+    <symbol id="download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></symbol>
+    <symbol id="replay" viewBox="0 0 24 24"><path d="M20 10a8 8 0 1 0 0 5M20 4v6h-6"/></symbol>
+    <symbol id="search" viewBox="0 0 24 24"><circle cx="10.6" cy="10.6" r="6.9"/><path d="m16 16 5 5"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+  </svg>
+  <a class="skip" href="#projects">Skip to projects</a>
+  <main>
+    <section class="hero" id="top" data-scene aria-label="Introduction">
+      <header>
+        <div class="wrap nav">
+          <a class="brand" href="#top" data-build><img src="./b.svg" width="26" height="26" alt="">Bharath<span>.</span></a>
+          <nav aria-label="Main navigation">
+            <a href="#projects" data-build="type">Projects</a>
+            <a href="#about" data-build="type">About</a>
+            <a href="#journey" data-build="type">Journey</a>
+            <a href="#contact" data-build="type">Contact</a>
+          </nav>
+          <a class="talk" href="#contact" data-build>Let’s talk <svg class="icon"><use href="#arrow"/></svg></a>
+        </div>
+      </header>
+      <div class="wrap mast">
+        <div><strong data-build="type">Full stack developer</strong><span data-build="type">Web apps · APIs · Python</span></div>
+        <span class="signal" data-build>B.E. Class of 2026</span>
+      </div>
+      <div class="word" data-build="sign" aria-hidden="true"><div>PORTFOLIO</div></div>
+      <div class="portrait" data-build="portrait" data-team>
+        <img src="./bharath.webp" alt="Illustrated portrait of B Bharath" width="1254" height="1254" fetchpriority="high">
+        <canvas aria-hidden="true"></canvas>
+      </div>
+      <div class="wrap hero-main">
+        <div class="intro">
+          <div class="hello" data-build="type">Hi, I’m</div>
+          <h1 data-build="type"><span class="sr">B </span>Bharath<span class="red">.</span></h1>
+          <h2 data-build="type">Full stack developer</h2>
+          <p data-build="type">I build web apps with the MERN stack and write Python chatbots. I’m interested in generative AI and data-driven solutions.</p>
+          <div class="actions">
+            <a class="button" href="#projects" data-build="type">See projects <svg class="icon"><use href="#arrow"/></svg></a>
+            <a class="download" href="./my_resume.pdf" download="B-Bharath-Resume.pdf" data-build>Download Resume <svg class="icon"><use href="#download"/></svg></a>
+          </div>
+        </div>
+        <div class="stats">
+          <p data-build="type">Beyond the classroom.</p>
+          <dl>
+            <div><dt data-build="type">LeetCode problems solved</dt><dd data-build="count">50+</dd></div>
+            <div><dt data-build="type">Featured projects</dt><dd data-build="count">3</dd></div>
+            <div><dt data-build="type">Certifications</dt><dd data-build="count">2</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <section class="band wrap" id="projects" data-scene aria-labelledby="project-heading">
+      <div class="heading"><span data-build="count">01</span><h2 id="project-heading" data-build="type">Projects<span class="red">.</span></h2></div>
+      <div class="tools">
+        <div class="filters" role="group" aria-label="Filter by technology">
+          <button data-filter="all" aria-pressed="true" data-build>All</button>
+          <button data-filter="mern" aria-pressed="false" data-build>MERN</button>
+          <button data-filter="python" aria-pressed="false" data-build>Python</button>
+          <button data-filter="javascript" aria-pressed="false" data-build>JavaScript</button>
+        </div>
+        <label class="search" data-build><svg class="icon"><use href="#search"/></svg><input type="search" placeholder="Search projects" aria-label="Search projects"></label>
+      </div>
+      <div class="project-grid">
+        <article data-build data-team data-category="mern" data-project="stays">
+          <div class="screen stays" data-build aria-hidden="true">
+            <div class="listing">
+              <div class="appbar"><b>⌂</b><strong>Stays</strong><span>Listings</span><i></i></div>
+              <div class="house"><div></div><i></i><b></b></div>
+              <div class="listing-info"><strong>Explore stays</strong><span>View map ↗</span></div>
+            </div>
+          </div>
+          <div class="project-meta"><span data-build="type">MERN stack</span><time data-build="count">2026</time></div>
+          <h3 data-build="type">Airbnb Website</h3>
+          <p data-build="type">A place to browse stays, map properties and write reviews.</p>
+          <button data-build class="project-open">View project <svg class="icon"><use href="#arrow"/></svg></button>
+        </article>
+        <article data-build data-team data-category="python" data-project="chat">
+          <div class="screen chatbot" data-build aria-hidden="true">
+            <div class="chat-window">
+              <div class="appbar"><b>&gt;_</b><strong>Python Chatbot</strong><i></i></div>
+              <div class="exchange"><span>Hello!</span><span>Hi, how can I help?</span></div>
+              <div class="mock-input">Type a message <b>↑</b></div>
+            </div>
+          </div>
+          <div class="project-meta"><span data-build="type">Python</span><time data-build="count">2026</time></div>
+          <h3 data-build="type">Python Chatbot</h3>
+          <p data-build="type">A rule-based chatbot that responds to keywords and greets you by time of day.</p>
+          <button data-build class="project-open">View project <svg class="icon"><use href="#arrow"/></svg></button>
+        </article>
+        <article data-build data-team data-category="javascript" data-project="memory">
+          <div class="screen memory" data-build aria-hidden="true">
+            <div class="game-title">Simon Says</div><div class="pads"><i></i><i></i><i></i><i></i></div>
+            <div class="game-instruction">Repeat the sequence</div>
+          </div>
+          <div class="project-meta"><span data-build="type">JavaScript</span><time data-build="count">2025</time></div>
+          <h3 data-build="type">Simon Says Game</h3>
+          <p data-build="type">A memory game with sound, animation and a longer pattern each round.</p>
+          <button data-build class="project-open">View project <svg class="icon"><use href="#arrow"/></svg></button>
+        </article>
+      </div>
+      <div class="empty" hidden>No matching projects. <button>Clear filters</button></div>
+      <span class="sr" id="result" role="status"></span>
+    </section>
+
+    <section class="compare wrap" data-scene aria-labelledby="compare-title">
+      <div class="compare-copy">
+        <h2 data-build="type" class="stack" id="compare-title">From draft.<br>To <em>live.</em></h2>
+        <p data-build="type">Drag to see the Python chatbot take shape.</p>
+      </div>
+      <div class="comparison" data-build="slider" data-team>
+        <div class="chatbot" aria-hidden="true"></div>
+        <div class="draft" aria-hidden="true"></div>
+        <span class="draft-tag" data-build>Draft</span><span class="live-tag" data-build>Live</span>
+        <div class="drag-line" aria-hidden="true"><b>‹ ›</b></div>
+        <input type="range" min="0" max="100" value="50" aria-label="Chatbot draft and finished design comparison" aria-valuetext="50% draft">
+      </div>
+    </section>
+
+    <section class="band wrap" id="about" data-scene aria-labelledby="about-heading">
+      <div class="heading"><span data-build="count">02</span><h2 id="about-heading" data-build="type">About<span class="red">.</span></h2></div>
+      <div class="about-grid">
+        <p class="bio" data-build="type">I’m B Bharath. I studied Computer Science and Engineering in Ballari. I’ve built REST APIs, connected them to MongoDB and deployed web apps with React.</p>
+        <div class="steps">
+          <h3 data-build="type">From idea to live</h3>
+          <ol>
+            <li data-build="type">Break down the problem</li>
+            <li data-build="type">Model the data</li>
+            <li data-build="type">Build the REST API</li>
+            <li data-build="type">Connect the interface</li>
+            <li data-build="type">Deploy the app</li>
+          </ol>
+        </div>
+        <blockquote data-build data-team><span>“</span>Passionate about continuous learning and developing innovative technology solutions.</blockquote>
+      </div>
+      <dl class="skills">
+        <div data-build><dt>Languages</dt><dd>Python, JavaScript, C++</dd></div>
+        <div data-build><dt>Frontend</dt><dd>React.js, HTML5, CSS3</dd></div>
+        <div data-build><dt>Backend</dt><dd>Node.js, Express.js, REST APIs</dd></div>
+        <div data-build><dt>Databases</dt><dd>MongoDB, Mongoose, SQL</dd></div>
+        <div data-build><dt>Tools</dt><dd>GitHub, Docker, GitHub Actions</dd></div>
+        <div data-build><dt>Core skills</dt><dd>Data structures and algorithms, problem-solving, object-oriented programming</dd></div>
+      </dl>
+    </section>
+
+    <section class="band wrap" id="journey" data-scene aria-labelledby="journey-heading">
+      <div class="heading"><span data-build="count">03</span><h2 id="journey-heading" data-build="type">Journey<span class="red">.</span></h2></div>
+      <div class="timeline">
+        <details>
+          <summary><span data-build>Feb – Jul 2026</span><strong data-build="type">MERN Stack Training<small>Ramaiah Academy</small></strong><i data-build></i></summary>
+          <p>I completed full-stack training in MongoDB, Express.js, React.js and Node.js. I built REST APIs and worked on routing, authentication and database integration using the MVC architecture.</p>
+        </details>
+        <details>
+          <summary><span data-build>2022 – 2026</span><strong data-build="type">B.E. in Computer Science and Engineering<small>Rao Bahadur Y. Mahabaleswarappa Engineering College, Ballari</small></strong><i data-build></i></summary>
+          <p>Ballari, Karnataka, India · CGPA of 8.31</p>
+        </details>
+        <details>
+          <summary><span data-build>Jun 2021 – Mar 2022</span><strong data-build="type">12th Grade<small>Satyam P U College, Ballari</small></strong><i data-build></i></summary>
+          <p>Ballari, Karnataka, India · 84.16%</p>
+        </details>
+        <details>
+          <summary><span data-build>Jun 2019 – Mar 2020</span><strong data-build="type">10th Grade<small>Satyam International School, Ballari</small></strong><i data-build></i></summary>
+          <p>Ballari, Karnataka, India · 71%</p>
+        </details>
+      </div>
+      <div class="certs">
+        <h3 data-build="type">Certifications</h3>
+        <p data-build>Data Structures and Algorithms <span>Apna College</span></p>
+        <p data-build>MERN Stack Certification <span>Ramaiah Academy</span></p>
+      </div>
+    </section>
+
+    <section class="band wrap" id="contact" data-scene aria-labelledby="contact-heading">
+      <div class="heading"><span data-build="count">04</span><h2 id="contact-heading" data-build="type">Contact<span class="red">.</span></h2></div>
+      <div class="contact-grid">
+        <div class="links">
+          <a href="mailto:bbharath.cse.rymec@gmail.com" data-build><span>Email</span>bbharath.cse.rymec@gmail.com <svg class="icon"><use href="#arrow"/></svg></a>
+          <a href="tel:+918050684069" data-build><span>Phone</span>+91 8050684069 <svg class="icon"><use href="#arrow"/></svg></a>
+          <a href="https://www.linkedin.com/in/bharath-banakar-b587813aa/" target="_blank" rel="noopener noreferrer" data-build><span>LinkedIn</span>bharath-banakar-b587813aa <svg class="icon"><use href="#arrow"/></svg></a>
+          <a href="https://github.com/Bharath-hub-16" target="_blank" rel="noopener noreferrer" data-build><span>GitHub</span>Bharath-hub-16 <svg class="icon"><use href="#arrow"/></svg></a>
+          <a href="./my_resume.pdf" download="B-Bharath-Resume.pdf" data-build><span>PDF</span>Download Resume <svg class="icon"><use href="#download"/></svg></a>
+        </div>
+        <div class="live-card" data-build data-team>
+          <h3 class="stack">Built<br>live<span class="red">.</span></h3>
+          <button class="button replay" data-build>Replay build <svg class="icon"><use href="#replay"/></svg></button>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="wrap" data-scene>
+    <span data-build>© B Bharath</span>
+    <a data-build href="#top">Back to top ↑</a>
+  </footer>
+  <div id="overlay" aria-hidden="true"></div>
+  <aside class="bar" aria-label="Build controls" hidden>
+    <div class="faces" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+    <span class="agents"><b>18</b> <span>agents</span></span>
+    <span class="layers"><b>0</b> / <span>101</span> layers</span>
+    <progress value="0" max="101" aria-label="Build progress"></progress>
+    <button class="status" aria-label="Toggle automatic scrolling (F)" title="Auto-scroll (F)" aria-pressed="false">Building</button>
+    <button class="speed" title="Change build speed" aria-label="Change build speed">1×</button>
+    <button class="replay" title="Replay build" aria-label="Replay build"><svg class="icon"><use href="#replay"/></svg></button>
+  </aside>
+  <dialog id="project-dialog" aria-labelledby="dialog-title" data-lenis-prevent>
+    <button class="close" aria-label="Close project"><svg class="icon"><use href="#close"/></svg></button>
+    <p class="meta"></p><h2 id="dialog-title"></h2>
+    <div class="dialog-content"></div>
+  </dialog>
+  <template id="stays">
+    <p>I built this Airbnb-inspired site with the MERN stack. I used the MVC pattern to separate the data, request handling and interface.</p>
+    <div class="features">
+      <details><summary>Listings and reviews<i></i></summary><p>I built REST APIs with Express.js, MongoDB and Mongoose to create, read, update and delete listings and reviews.</p></details>
+      <details><summary>Authentication<i></i></summary><p>Passport.js handles sign-in and Express Sessions keeps users signed in between requests.</p></details>
+      <details><summary>Photos and maps<i></i></summary><p>I used Cloudinary for listing photos and Mapbox to show property locations.</p></details>
+    </div>
+    <p class="availability">The hosted demo may be temporarily unavailable.</p>
+    <a class="button" href="https://airbnb-1-kqw1.onrender.com/" target="_blank" rel="noopener noreferrer">Try live demo <svg class="icon"><use href="#arrow"/></svg></a>
+  </template>
+  <template id="chat">
+    <p>I used Python dictionaries, conditionals, loops and functions to match keywords and manage a conversation. This interactive preview demonstrates those rules in the browser.</p>
+    <div class="try-chat">
+      <div role="log" aria-label="Chat preview" data-lenis-prevent></div>
+      <form><input name="message" aria-label="Message" placeholder="Type a message" maxlength="200" required autocomplete="off"><button class="button">Send</button></form>
+    </div>
+  </template>
+  <template id="memory">
+    <p>I built the game in HTML5, CSS3 and JavaScript. Try this pattern preview, then repeat the sequence as it grows.</p>
+    <div class="try-game">
+      <div class="pads"><button aria-label="Top left"></button><button aria-label="Top right"></button><button aria-label="Bottom left"></button><button aria-label="Bottom right"></button></div>
+      <div role="status">Score 0</div>
+      <button class="button start">Start preview</button>
+      <button class="sound" aria-pressed="true">Sound on</button>
+    </div>
+    <a class="external" href="https://simon-says-game-5snjrhmtg-bharath-hub-16s-projects.vercel.app/" target="_blank" rel="noopener noreferrer">Original deployment (Vercel sign-in) <svg class="icon"><use href="#arrow"/></svg></a>
+  </template>
+</body>
+</html>
